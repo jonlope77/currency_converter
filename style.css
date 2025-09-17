@@ -1,0 +1,3 @@
+body{font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f8f9fa}
+.hero{background:linear-gradient(90deg,#0d6efd66,#6610f266);padding:40px;border-radius:6px;margin-top:20px;color:white}
+.card{border-radius:10px}
